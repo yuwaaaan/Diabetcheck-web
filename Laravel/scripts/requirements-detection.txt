@@ -1,0 +1,4 @@
+numpy>=1.24
+Pillow>=10.0
+tensorflow==2.16.1
+# Untuk Linux tertentu, bisa diganti ke tflite-runtime jika dibutuhkan.
